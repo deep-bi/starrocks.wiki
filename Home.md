@@ -11,7 +11,7 @@ Starting with StarRocks 3.5.x patched releases use the format `<starrocks-versio
 
 Each new patched release in a given line is cumulative, meaning that the **latest patch includes all fixes from earlier patches of the same base version.**
 
-Patched releases contain security updates, stability or performance improvements, or new features not present in the upstream version. Each patched release includes a detailed explanation of the applied modifications. The patched releases are designed so as not to remove or limit any functionality present in the upstream versions.
+Patched releases contain security updates, stability or performance improvements, or new features not present in the upstream version. Each patched release includes a detailed explanation that outlines the applied modifications. The patched releases are designed to preserve and not remove or limit the existing functionality of the upstream versions.
 
 ## Latest Patched Releases by Major Version
 

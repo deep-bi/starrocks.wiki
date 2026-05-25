@@ -13,7 +13,7 @@ Each new patched release in a given line is cumulative, meaning that the **lates
 
 Patched releases contain security updates, stability or performance improvements, or new features not present in the upstream version. Each patched release includes a detailed explanation that outlines the applied modifications. The patched releases are designed to preserve and not remove or limit the existing functionality of the upstream versions.
 
-## Latest Patched Releases by Major Version
+## Latest Patched Releases by StarRocks Version
 
 |StarRocks version | Latest patched release (link)|
 |:-------------:|:-------------------:|

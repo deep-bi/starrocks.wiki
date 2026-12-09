@@ -18,7 +18,7 @@ Patched releases contain security updates, stability or performance improvements
 |StarRocks version | Latest patched release (link)|
 |:-------------:|:-------------------:|
 |3.5            | [3.5.21-deepbi2](https://github.com/deep-bi/starrocks/releases/tag/3.5.21-deepbi2) |
-|4.0            | [4.0.16-deepbi1](https://github.com/deep-bi/starrocks/releases/tag/4.0.16-deepbi1) |
+|4.0            | [4.0.17-deepbi1](https://github.com/deep-bi/starrocks/releases/tag/4.0.17-deepbi1) |
 |4.1            | [4.1.7-deepbi4](https://github.com/deep-bi/starrocks/releases/tag/4.1.7-deepbi4)   |
 |4.2            | Contact starrocks@deep.bi for availability |
 
